@@ -1,9 +1,4 @@
 
----
-layout: default
-title: Sonic-5090 | Portfolio
----
-
 # `> whoami`
 
 Hey! I'm **Sonic-5090**.
@@ -32,7 +27,7 @@ Some of the areas I enjoy:
 
 ---
 
-## `> tech-stack`
+## `> techstack`
 
 | Technology | Area |
 |:-----------|:-----|
@@ -70,7 +65,7 @@ An experimental project exploring creative coding and AI-assisted development wo
 
 ---
 
-## `> beyond_the_keyboard`
+## `> beyondthekeyboard`
 
 Not everything is about code.
 
@@ -80,7 +75,7 @@ I like the creative side of programming just as much: experimenting, breaking th
 
 ---
 
-## `> find_me_online`
+## `> findmeonline`
 
 You can find me around the internet:
 
@@ -90,5 +85,5 @@ You can find me around the internet:
 ---
 
 <p align="center">
-  <em>Built with curiosity, creativity, and a little bit of code.</em>
+  <em>Built with uhh i foror 💀</em>
 </p>
